@@ -592,3 +592,25 @@ Week 11-12：Kubelet（选读）
 
 > 记住：K8s 源码的核心设计思想是**声明式 API + 控制循环（Reconcile Loop）**。
 > 一旦你理解了这个模式，整个系统的逻辑就会变得清晰。
+
+---
+
+## 详细分章文档
+
+如需更深入的学习，请参阅 [`docs/learning-guide/`](docs/learning-guide/README.md) 目录下的分章详解文档：
+
+| 编号 | 主题 | 文档 |
+|------|------|------|
+| 01 | 仓库结构总览 | [01-repository-structure.md](docs/learning-guide/01-repository-structure.md) |
+| 02 | apimachinery 核心机制 | [02-apimachinery.md](docs/learning-guide/02-apimachinery.md) |
+| 03 | API 类型定义详解 | [03-api-types.md](docs/learning-guide/03-api-types.md) |
+| 04 | client-go 架构详解 | [04-client-go.md](docs/learning-guide/04-client-go.md) |
+| 05 | kube-apiserver 源码解析 | [05-kube-apiserver.md](docs/learning-guide/05-kube-apiserver.md) |
+| 06 | kube-controller-manager 源码解析 | [06-kube-controller-manager.md](docs/learning-guide/06-kube-controller-manager.md) |
+| 07 | kube-scheduler 源码解析 | [07-kube-scheduler.md](docs/learning-guide/07-kube-scheduler.md) |
+| 08 | kubelet 源码解析 | [08-kubelet.md](docs/learning-guide/08-kubelet.md) |
+| 09 | 控制器模式精读 | [09-controller-pattern.md](docs/learning-guide/09-controller-pattern.md) |
+| 10 | 准入控制 | [10-admission-control.md](docs/learning-guide/10-admission-control.md) |
+| 11 | API 扩展机制 | [11-api-extension.md](docs/learning-guide/11-api-extension.md) |
+| 12 | 代码生成 | [12-code-generation.md](docs/learning-guide/12-code-generation.md) |
+| 13 | 实战练习 | [13-practical-exercises.md](docs/learning-guide/13-practical-exercises.md) |
